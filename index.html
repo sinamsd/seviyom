@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Telefon Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="phone">
+  <div class="screen">
+
+    <!-- 1. Bildirim -->
+    <div class="notification" id="notify">📩 Yeni Bildirim! Tıkla</div>
+
+    <!-- 2. Şarkı seçim ekranı -->
+    <div class="songs" id="songs">
+      <div class="song-grid-vert">
+        <div class="song-vert" data-audio="Ses/sarki1.mp3" data-title="Şarkı 1">
+          <img src="img/güldüğün.png" alt="Şarkı 1">
+          <p>GÜLDÜĞÜN GÜN</p>
+        </div>
+        <div class="song-vert" data-audio="ses/müjdeler.mp3" data-title="Şarkı 2">
+          <img src="img/müjdeler.jpeg" alt="Şarkı 2">
+          <p>HAYDİ GEL MÜJDELER VER</p>
+        </div>
+        <div class="song-vert" data-audio="Ses/dün.mp3" data-title="Şarkı 3">
+          <img src="img/aynı.jpeg" alt="Şarkı 3">
+          <p>AYNI DÜNDEYİZ</p>
+        </div>
+        <div class="song-vert" data-audio="Ses/ulubatlı.mp3" data-title="Şarkı 4">
+          <img src="img/ulubatlı.jpeg" alt="Şarkı 4">
+          <p>ULUBATLI HASAN</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. Player ekranı -->
+    <div class="player-screen" id="playerScreen">
+      <div class="player-header">
+        🎧 Çalan: <span id="currentSong">-</span>
+      </div>
+      <audio id="audioPlayer" controls autoplay></audio>
+
+      <div class="content">
+        <div class="row">
+  <div class="text-box">
+    Aslında hikâyeye kabaca baktığımızda, burası bubble tea içerken başlıyor. Devamında neler olacağı ya da başımıza neler geleceği hakkında hiçbir şeyden haberimiz yok.
+  </div>
+  <img src="img/cafe.jpg" alt="Fotoğraf" class="image-box">
+</div>
+<div class="row">
+  <div class="text-box">
+    Gelişme kısmına baktığımızda neler olduğunu düşünmek ya da düşündürmek istemiyorum; sadece seninle önüme bakıp mutlu olmak istiyorum.
+  </div>
+  <img src="img/yanak.jpg" alt="Fotoğraf" class="image-box">
+</div>
+<div class="row">
+  <div class="text-box">
+    Şu an baktığımda fazlasıyla mutluyum ve bu yapıyı sonuna kadar korumak istiyorum. Aklındaki ve aklımdaki duvarları yıkıp yerine yenilerini yaptıktan sonra, el ele hayatımızı mutlu şekilde yaşamak.
+  </div>
+  <img src="img/sarıl.jpg" alt="Fotoğraf" class="image-box">
+</div>
+<div class="row">
+  <div class="text-box">
+    BEN KAZANDIM!!!
+  </div>
+  <img src="img/tekken.jpeg" alt="Fotoğraf" class="image-box">
+</div>
+
+
+
+
+
+        <button id="readButton" class="read-btn">Okudum ✅</button>
+      </div>
+    </div>
+
+    <!-- 4. Love ekranı -->
+    <div class="love-screen" id="loveScreen">
+      <div class="love-content">
+        <img src="img/tweeyt.gif" alt="Sevgi Foto" class="love-image">
+        <h2 class="love-text">   💖    Seni Çok Seviyorum 💖</h2>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
